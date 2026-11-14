@@ -2,6 +2,20 @@
 
 **EventSeat** is a Java-based network application designed to provide real-time seat booking for concerts and events.
 
+## 👥 Team Contributions
+
+EventSeat was developed collaboratively. The responsibilities below summarize major feature contributions; commit counts are not a measure of equal effort.
+
+| Team member | Main contributions | GitHub evidence |
+|---|---|---|
+| **Nalindu** ([@mnalindu](https://github.com/mnalindu)) | Original EventSeat architecture, Java TCP server, JavaFX desktop application, MySQL integration and initial project foundation. | [Original repository history](https://github.com/mnalindu/EventSeat/commits/main) |
+| **Sadini** ([@Sadininimnadi2002](https://github.com/Sadininimnadi2002)) | TCP heartbeat and connected-client/network-latency monitoring; React booking interface, styling and visual assets. | [Heartbeat PR #2](https://github.com/Raviya257675/EventSeat/pull/2), [React UI commit `6ff8a4f`](https://github.com/Raviya257675/EventSeat/commit/6ff8a4f) |
+| **Raviya** ([@Raviya257675](https://github.com/Raviya257675)) | Real-time seat holds and 60-second expiry; LAN host configuration, portable JavaFX client packaging, Node HTTP/WebSocket gateway, Java–React integration and tests. | [Seat Hold PR #1](https://github.com/Raviya257675/EventSeat/pull/1), [Web Integration PR #3](https://github.com/Raviya257675/EventSeat/pull/3) |
+
+**Collaborative integration:** [PR #3](https://github.com/Raviya257675/EventSeat/pull/3) contains Sadini's React UI commit (`6ff8a4f`) and Raviya's networking, packaging and integration commit (`b371e5b`). The Git commit history preserves individual authorship and the merged PRs document the feature work.
+
+---
+
 ## Current client options
 
 - [React web integration, architecture and Windows run commands](WEB_INTEGRATION.md)
